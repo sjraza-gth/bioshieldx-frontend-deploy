@@ -40,7 +40,7 @@ async function addScan() {
     <h2>Scan List</h2>
 
     <!-- Add Form -->
-    <div style="max-width: 600px; margin: auto;">
+    <div style="max-width: 600px; margin: auto; margin-bottom: 20px;">
       <input
         v-model="newProduct"
         placeholder="Product name"
