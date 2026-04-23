@@ -6,7 +6,7 @@ const props = defineProps<{
 }>();
 
 function getRiskLevel(ingredient: string): string {
-  const highRisk = ["glyphosate", "lead", "asbestos"];
+  const highRisk = ["glyphosate", "dichloromethane", "asbestos"];
 
   return highRisk.some(risk =>
     ingredient.toLowerCase().includes(risk)
