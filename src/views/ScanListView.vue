@@ -63,7 +63,7 @@ async function addScan() {
     </div>
 
     <!-- List -->
-    <ul>
+    <ul style="list-style: none; padding: 0;">
       <ScanCard
         v-for="scan in scans"
         :key="scan.id"

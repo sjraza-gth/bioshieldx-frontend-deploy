@@ -5,13 +5,15 @@ let scans: Scan[] = [
     id: "1",
     productName: "Weed Killer X",
     ingredient: "Glyphosate",
-    createdAt: "2026-04-01"
+    createdAt: "2026-04-01",
+    photoUrl: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=200"
   },
   {
     id: "2",
     productName: "Paint Remover",
     ingredient: "Lead",
-    createdAt: "2026-04-02"
+    createdAt: "2026-04-02",
+    photoUrl: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=200"
   }
 ];
 
